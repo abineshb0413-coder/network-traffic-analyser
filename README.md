@@ -4,6 +4,8 @@ A hands-on packet capture and analysis project that captures live network traffi
 
 Built with **tcpdump, Wireshark/TShark, Nmap, Python and Scapy**.
 
+📄 **Full project report:** [PDF](docs/report/Network_Traffic_Analyser_Project_Report.pdf) · [Word](docs/report/Network_Traffic_Analyser_Project_Report.docx)
+
 ![Analyser output](docs/images/analyzer_output.png)
 
 ---
@@ -114,6 +116,7 @@ scripts/
 capture/lab_capture.pcap # sample capture (open it in Wireshark)
 output/                  # sample analyser results + Nmap output
 docs/images/             # charts and evidence screenshots
+docs/report/             # full project report (PDF + Word)
 ```
 
 ## 🧠 Skills demonstrated
