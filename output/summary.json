@@ -1,0 +1,159 @@
+{
+  "packets": 3935,
+  "bytes": 1260937,
+  "duration_s": 53.15,
+  "start": "2026-12-10 17:32:58",
+  "protocols": {
+    "DNS": 48,
+    "HTTPS/TLS": 304,
+    "TCP-other": 2844,
+    "HTTP": 123,
+    "FTP": 24,
+    "Telnet": 584,
+    "ICMP": 8
+  },
+  "top_talkers_bytes": {
+    "104.16.11.34": 835716,
+    "127.0.0.1": 254876,
+    "151.101.192.223": 88949,
+    "192.0.2.2": 64512,
+    "160.79.104.10": 13730,
+    "203.0.113.53": 3154
+  },
+  "top_dst_ports": {
+    "23": 60,
+    "4444": 49,
+    "3306": 33,
+    "53": 25,
+    "8080": 12,
+    "21": 4,
+    "443": 3,
+    "40205": 1,
+    "37380": 1,
+    "39650": 1,
+    "41037": 1,
+    "59266": 1,
+    "54887": 1,
+    "41556": 1,
+    "59821": 1
+  },
+  "alert_counts": {
+    "High": 9,
+    "Medium": 4,
+    "Info": 1
+  },
+  "alerts": [
+    {
+      "time": "17:32:58",
+      "severity": "High",
+      "category": "Port scan",
+      "source": "127.0.0.1",
+      "destination": "127.0.0.1",
+      "detail": "SYN packets to 1027 distinct ports; 1032 RST replies (closed ports) - consistent with an Nmap SYN scan"
+    },
+    {
+      "time": "17:33:01",
+      "severity": "High",
+      "category": "Cleartext credentials",
+      "source": "127.0.0.1",
+      "destination": "127.0.0.1:8080",
+      "detail": "HTTP form credentials: username=admin&password=Su****"
+    },
+    {
+      "time": "17:33:01",
+      "severity": "High",
+      "category": "Cleartext credentials",
+      "source": "127.0.0.1",
+      "destination": "127.0.0.1:21",
+      "detail": "FTP USER command: USER student"
+    },
+    {
+      "time": "17:33:01",
+      "severity": "High",
+      "category": "Cleartext credentials",
+      "source": "127.0.0.1",
+      "destination": "127.0.0.1:21",
+      "detail": "FTP PASS command: PASS le****"
+    },
+    {
+      "time": "17:33:02",
+      "severity": "High",
+      "category": "Suspicious port",
+      "source": "127.0.0.1",
+      "destination": "127.0.0.1:23",
+      "detail": "60 connection attempt(s) to Telnet (23) - Cleartext remote login; credentials sent unencrypted"
+    },
+    {
+      "time": "17:33:02",
+      "severity": "High",
+      "category": "Brute-force pattern",
+      "source": "127.0.0.1",
+      "destination": "127.0.0.1:23",
+      "detail": "27 new login connections in 16.4s to one service"
+    },
+    {
+      "time": "17:33:02",
+      "severity": "High",
+      "category": "Cleartext credentials",
+      "source": "127.0.0.1",
+      "destination": "127.0.0.1:23",
+      "detail": "41 unique Telnet username/password strings readable in plain text"
+    },
+    {
+      "time": "17:33:10",
+      "severity": "High",
+      "category": "Suspicious port",
+      "source": "127.0.0.1",
+      "destination": "127.0.0.1:4444",
+      "detail": "49 connection attempt(s) to Metasploit default (4444) - Default Meterpreter/reverse-shell port"
+    },
+    {
+      "time": "17:33:21",
+      "severity": "High",
+      "category": "C2-style beaconing",
+      "source": "127.0.0.1",
+      "destination": "127.0.0.1:4444",
+      "detail": "15 connections every 2.00s (jitter 0.0%) - regular 'heartbeat' typical of malware call-backs"
+    },
+    {
+      "time": "",
+      "severity": "Medium",
+      "category": "Service enumeration",
+      "source": "127.0.0.1",
+      "destination": "127.0.0.1",
+      "detail": "Repeated banner/version probes to ports [21, 23, 3306, 4444, 8080] - consistent with 'nmap -sV' fingerprinting of open services"
+    },
+    {
+      "time": "17:33:01",
+      "severity": "Medium",
+      "category": "Suspicious port",
+      "source": "127.0.0.1",
+      "destination": "127.0.0.1:21",
+      "detail": "4 connection attempt(s) to FTP (21) - Cleartext file transfer; credentials sent unencrypted"
+    },
+    {
+      "time": "17:33:10",
+      "severity": "Medium",
+      "category": "Suspicious port",
+      "source": "127.0.0.1",
+      "destination": "127.0.0.1:3306",
+      "detail": "33 connection attempt(s) to MySQL (3306) - Database exposed on the network"
+    },
+    {
+      "time": "17:33:51",
+      "severity": "Medium",
+      "category": "DNS tunneling indicator",
+      "source": "192.0.2.2",
+      "destination": "exfil-lab.test",
+      "detail": "12 queries with long random subdomains (avg length 48, entropy 4.41 bits/char) - possible data exfiltration"
+    },
+    {
+      "time": "",
+      "severity": "Info",
+      "category": "ICMP echo (host discovery)",
+      "source": "127.0.0.1",
+      "destination": "127.0.0.1",
+      "detail": "4 echo requests to 1 host(s)"
+    }
+  ]
+}

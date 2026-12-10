@@ -1,0 +1,15 @@
+time,severity,category,source,destination,detail
+17:32:58,High,Port scan,127.0.0.1,127.0.0.1,SYN packets to 1027 distinct ports; 1032 RST replies (closed ports) - consistent with an Nmap SYN scan
+17:33:01,High,Cleartext credentials,127.0.0.1,127.0.0.1:8080,HTTP form credentials: username=admin&password=Su****
+17:33:01,High,Cleartext credentials,127.0.0.1,127.0.0.1:21,FTP USER command: USER student
+17:33:01,High,Cleartext credentials,127.0.0.1,127.0.0.1:21,FTP PASS command: PASS le****
+17:33:02,High,Suspicious port,127.0.0.1,127.0.0.1:23,60 connection attempt(s) to Telnet (23) - Cleartext remote login; credentials sent unencrypted
+17:33:02,High,Brute-force pattern,127.0.0.1,127.0.0.1:23,27 new login connections in 16.4s to one service
+17:33:02,High,Cleartext credentials,127.0.0.1,127.0.0.1:23,41 unique Telnet username/password strings readable in plain text
+17:33:10,High,Suspicious port,127.0.0.1,127.0.0.1:4444,49 connection attempt(s) to Metasploit default (4444) - Default Meterpreter/reverse-shell port
+17:33:21,High,C2-style beaconing,127.0.0.1,127.0.0.1:4444,15 connections every 2.00s (jitter 0.0%) - regular 'heartbeat' typical of malware call-backs
+,Medium,Service enumeration,127.0.0.1,127.0.0.1,"Repeated banner/version probes to ports [21, 23, 3306, 4444, 8080] - consistent with 'nmap -sV' fingerprinting of open services"
+17:33:01,Medium,Suspicious port,127.0.0.1,127.0.0.1:21,4 connection attempt(s) to FTP (21) - Cleartext file transfer; credentials sent unencrypted
+17:33:10,Medium,Suspicious port,127.0.0.1,127.0.0.1:3306,33 connection attempt(s) to MySQL (3306) - Database exposed on the network
+17:33:51,Medium,DNS tunneling indicator,192.0.2.2,exfil-lab.test,"12 queries with long random subdomains (avg length 48, entropy 4.41 bits/char) - possible data exfiltration"
+,Info,ICMP echo (host discovery),127.0.0.1,127.0.0.1,4 echo requests to 1 host(s)

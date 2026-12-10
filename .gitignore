@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# your own captures and run outputs (sample results in output/ are tracked)
+capture/*
+!capture/lab_capture.pcap
+live_output/
+test_output/
+*.pcapng
+.DS_Store

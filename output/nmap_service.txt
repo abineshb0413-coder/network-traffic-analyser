@@ -1,0 +1,72 @@
+# Nmap 7.94SVN scan initiated Thu Dec 10 17:33:10 2026 as: nmap -sV -p 21,23,3306,4444,8080 -oN /home/claude/nta/output/nmap_service.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000037s latency).
+
+PORT     STATE SERVICE VERSION
+21/tcp   open  ftp     vsftpd 3.0.3
+23/tcp   open  telnet?
+3306/tcp open  mysql?
+4444/tcp open  krb524?
+8080/tcp open  http    BaseHTTPServer 0.6 (Python 3.13.18)
+3 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port23-TCP:V=7.94SVN%I=7%D=12/10%Time=6B1A94FF%P=x86_64-pc-linux-gnu%r(
+SF:NULL,19,"Ubuntu\x2024\.04\x20LTS\r\nlogin:\x20")%r(GenericLines,19,"Ubu
+SF:ntu\x2024\.04\x20LTS\r\nlogin:\x20")%r(tn3270,19,"Ubuntu\x2024\.04\x20L
+SF:TS\r\nlogin:\x20")%r(GetRequest,19,"Ubuntu\x2024\.04\x20LTS\r\nlogin:\x
+SF:20")%r(HTTPOptions,19,"Ubuntu\x2024\.04\x20LTS\r\nlogin:\x20")%r(RTSPRe
+SF:quest,19,"Ubuntu\x2024\.04\x20LTS\r\nlogin:\x20")%r(RPCCheck,19,"Ubuntu
+SF:\x2024\.04\x20LTS\r\nlogin:\x20")%r(DNSVersionBindReqTCP,19,"Ubuntu\x20
+SF:24\.04\x20LTS\r\nlogin:\x20")%r(DNSStatusRequestTCP,19,"Ubuntu\x2024\.0
+SF:4\x20LTS\r\nlogin:\x20")%r(Help,19,"Ubuntu\x2024\.04\x20LTS\r\nlogin:\x
+SF:20")%r(SSLSessionReq,19,"Ubuntu\x2024\.04\x20LTS\r\nlogin:\x20")%r(Term
+SF:inalServerCookie,19,"Ubuntu\x2024\.04\x20LTS\r\nlogin:\x20")%r(TLSSessi
+SF:onReq,19,"Ubuntu\x2024\.04\x20LTS\r\nlogin:\x20")%r(Kerberos,19,"Ubuntu
+SF:\x2024\.04\x20LTS\r\nlogin:\x20")%r(SMBProgNeg,19,"Ubuntu\x2024\.04\x20
+SF:LTS\r\nlogin:\x20")%r(X11Probe,19,"Ubuntu\x2024\.04\x20LTS\r\nlogin:\x2
+SF:0")%r(FourOhFourRequest,19,"Ubuntu\x2024\.04\x20LTS\r\nlogin:\x20")%r(L
+SF:PDString,19,"Ubuntu\x2024\.04\x20LTS\r\nlogin:\x20")%r(LDAPSearchReq,19
+SF:,"Ubuntu\x2024\.04\x20LTS\r\nlogin:\x20")%r(LDAPBindReq,19,"Ubuntu\x202
+SF:4\.04\x20LTS\r\nlogin:\x20")%r(SIPOptions,19,"Ubuntu\x2024\.04\x20LTS\r
+SF:\nlogin:\x20")%r(LANDesk-RC,19,"Ubuntu\x2024\.04\x20LTS\r\nlogin:\x20")
+SF:%r(TerminalServer,19,"Ubuntu\x2024\.04\x20LTS\r\nlogin:\x20")%r(NCP,19,
+SF:"Ubuntu\x2024\.04\x20LTS\r\nlogin:\x20")%r(NotesRPC,19,"Ubuntu\x2024\.0
+SF:4\x20LTS\r\nlogin:\x20")%r(JavaRMI,19,"Ubuntu\x2024\.04\x20LTS\r\nlogin
+SF::\x20")%r(WMSRequest,19,"Ubuntu\x2024\.04\x20LTS\r\nlogin:\x20")%r(orac
+SF:le-tns,19,"Ubuntu\x2024\.04\x20LTS\r\nlogin:\x20")%r(ms-sql-s,19,"Ubunt
+SF:u\x2024\.04\x20LTS\r\nlogin:\x20")%r(afp,19,"Ubuntu\x2024\.04\x20LTS\r\
+SF:nlogin:\x20")%r(giop,19,"Ubuntu\x2024\.04\x20LTS\r\nlogin:\x20");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port3306-TCP:V=7.94SVN%I=7%D=12/10%Time=6B1A94FF%P=x86_64-pc-linux-gnu%
+SF:r(NULL,D,"5\.7\.33-mysql\0")%r(GenericLines,D,"5\.7\.33-mysql\0")%r(Get
+SF:Request,D,"5\.7\.33-mysql\0")%r(HTTPOptions,D,"5\.7\.33-mysql\0")%r(RTS
+SF:PRequest,D,"5\.7\.33-mysql\0")%r(RPCCheck,D,"5\.7\.33-mysql\0")%r(DNSVe
+SF:rsionBindReqTCP,D,"5\.7\.33-mysql\0")%r(DNSStatusRequestTCP,D,"5\.7\.33
+SF:-mysql\0")%r(Help,D,"5\.7\.33-mysql\0")%r(SSLSessionReq,D,"5\.7\.33-mys
+SF:ql\0")%r(TerminalServerCookie,D,"5\.7\.33-mysql\0")%r(TLSSessionReq,D,"
+SF:5\.7\.33-mysql\0")%r(Kerberos,D,"5\.7\.33-mysql\0")%r(SMBProgNeg,D,"5\.
+SF:7\.33-mysql\0")%r(X11Probe,D,"5\.7\.33-mysql\0")%r(FourOhFourRequest,D,
+SF:"5\.7\.33-mysql\0")%r(LPDString,D,"5\.7\.33-mysql\0")%r(LDAPSearchReq,D
+SF:,"5\.7\.33-mysql\0")%r(LDAPBindReq,D,"5\.7\.33-mysql\0")%r(SIPOptions,D
+SF:,"5\.7\.33-mysql\0")%r(LANDesk-RC,D,"5\.7\.33-mysql\0")%r(TerminalServe
+SF:r,D,"5\.7\.33-mysql\0")%r(NCP,D,"5\.7\.33-mysql\0")%r(NotesRPC,D,"5\.7\
+SF:.33-mysql\0")%r(JavaRMI,D,"5\.7\.33-mysql\0")%r(WMSRequest,D,"5\.7\.33-
+SF:mysql\0")%r(oracle-tns,D,"5\.7\.33-mysql\0")%r(ms-sql-s,D,"5\.7\.33-mys
+SF:ql\0")%r(afp,D,"5\.7\.33-mysql\0")%r(giop,D,"5\.7\.33-mysql\0");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port4444-TCP:V=7.94SVN%I=7%D=12/10%Time=6B1A94FF%P=x86_64-pc-linux-gnu%
+SF:r(NULL,3,"ok\n")%r(GetRequest,3,"ok\n")%r(SSLSessionReq,3,"ok\n")%r(TLS
+SF:SessionReq,3,"ok\n")%r(SSLv23SessionReq,3,"ok\n")%r(GenericLines,3,"ok\
+SF:n")%r(HTTPOptions,3,"ok\n")%r(RTSPRequest,3,"ok\n")%r(RPCCheck,3,"ok\n"
+SF:)%r(DNSVersionBindReqTCP,3,"ok\n")%r(DNSStatusRequestTCP,3,"ok\n")%r(He
+SF:lp,3,"ok\n")%r(TerminalServerCookie,3,"ok\n")%r(Kerberos,3,"ok\n")%r(SM
+SF:BProgNeg,3,"ok\n")%r(X11Probe,3,"ok\n")%r(FourOhFourRequest,3,"ok\n")%r
+SF:(LPDString,3,"ok\n")%r(LDAPSearchReq,3,"ok\n")%r(LDAPBindReq,3,"ok\n")%
+SF:r(SIPOptions,3,"ok\n")%r(LANDesk-RC,3,"ok\n")%r(TerminalServer,3,"ok\n"
+SF:)%r(NCP,3,"ok\n")%r(NotesRPC,3,"ok\n")%r(JavaRMI,3,"ok\n")%r(WMSRequest
+SF:,3,"ok\n")%r(oracle-tns,3,"ok\n")%r(ms-sql-s,3,"ok\n")%r(afp,3,"ok\n")%
+SF:r(giop,3,"ok\n");
+Service Info: OS: Unix
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec 10 17:33:16 2026 -- 1 IP address (1 host up) scanned in 6.22 seconds

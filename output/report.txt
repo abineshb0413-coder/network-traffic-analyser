@@ -1,0 +1,58 @@
+======================================================================
+ NETWORK TRAFFIC ANALYZER - REPORT
+======================================================================
+ Capture start : 2026-12-10 17:32:58
+ Duration      : 53.15 s
+ Packets       : 3935
+ Bytes         : 1,260,937
+
+ PROTOCOLS
+   TCP-other     2844 pkts    194,114 bytes
+   Telnet         584 pkts     46,374 bytes
+   HTTPS/TLS      304 pkts  1,000,502 bytes
+   HTTP           123 pkts     11,657 bytes
+   DNS             48 pkts      5,683 bytes
+   FTP             24 pkts      1,775 bytes
+   ICMP             8 pkts        832 bytes
+
+ TOP DESTINATION PORTS (connection attempts)
+   23         60   <-- high-risk
+   4444       49   <-- high-risk
+   3306       33   <-- high-risk
+   53         25
+   8080       12
+   21          4   <-- high-risk
+   443         3
+   40205       1
+   37380       1
+   39650       1
+
+ ALERTS (14)
+   [High  ] 17:32:58 Port scan                 127.0.0.1 -> 127.0.0.1
+            SYN packets to 1027 distinct ports; 1032 RST replies (closed ports) - consistent with an Nmap SYN scan
+   [High  ] 17:33:01 Cleartext credentials     127.0.0.1 -> 127.0.0.1:8080
+            HTTP form credentials: username=admin&password=Su****
+   [High  ] 17:33:01 Cleartext credentials     127.0.0.1 -> 127.0.0.1:21
+            FTP USER command: USER student
+   [High  ] 17:33:01 Cleartext credentials     127.0.0.1 -> 127.0.0.1:21
+            FTP PASS command: PASS le****
+   [High  ] 17:33:02 Suspicious port           127.0.0.1 -> 127.0.0.1:23
+            60 connection attempt(s) to Telnet (23) - Cleartext remote login; credentials sent unencrypted
+   [High  ] 17:33:02 Brute-force pattern       127.0.0.1 -> 127.0.0.1:23
+            27 new login connections in 16.4s to one service
+   [High  ] 17:33:02 Cleartext credentials     127.0.0.1 -> 127.0.0.1:23
+            41 unique Telnet username/password strings readable in plain text
+   [High  ] 17:33:10 Suspicious port           127.0.0.1 -> 127.0.0.1:4444
+            49 connection attempt(s) to Metasploit default (4444) - Default Meterpreter/reverse-shell port
+   [High  ] 17:33:21 C2-style beaconing        127.0.0.1 -> 127.0.0.1:4444
+            15 connections every 2.00s (jitter 0.0%) - regular 'heartbeat' typical of malware call-backs
+   [Medium]          Service enumeration       127.0.0.1 -> 127.0.0.1
+            Repeated banner/version probes to ports [21, 23, 3306, 4444, 8080] - consistent with 'nmap -sV' fingerprinting of open services
+   [Medium] 17:33:01 Suspicious port           127.0.0.1 -> 127.0.0.1:21
+            4 connection attempt(s) to FTP (21) - Cleartext file transfer; credentials sent unencrypted
+   [Medium] 17:33:10 Suspicious port           127.0.0.1 -> 127.0.0.1:3306
+            33 connection attempt(s) to MySQL (3306) - Database exposed on the network
+   [Medium] 17:33:51 DNS tunneling indicator   192.0.2.2 -> exfil-lab.test
+            12 queries with long random subdomains (avg length 48, entropy 4.41 bits/char) - possible data exfiltration
+   [Info  ]          ICMP echo (host discovery)127.0.0.1 -> 127.0.0.1
+            4 echo requests to 1 host(s)
